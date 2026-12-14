@@ -1,0 +1,6 @@
+[
+  "backend/tests/test_api.py::test_auth_register_login_and_profile",
+  "backend/tests/test_api.py::test_health_and_dashboard",
+  "backend/tests/test_experiments.py::test_experiment_lifecycle_and_ml_training",
+  "backend/tests/test_models.py::test_model_registry_and_reports"
+]

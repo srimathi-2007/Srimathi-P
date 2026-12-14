@@ -1,0 +1,10 @@
+node_modules
+dist
+.venv
+__pycache__
+*.pyc
+.env
+*.db
+mlflow/mlruns/*
+mlflow/artifacts/*
+ml_models/saved_models/*.joblib

@@ -1,0 +1,52 @@
+{
+  "algorithm": "RandomForestRegressor",
+  "dataset": "california_housing.csv",
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "metrics": {
+    "mae": 0.2435,
+    "mse": 0.0953,
+    "rmse": 0.3087,
+    "r2_score": 0.9331
+  },
+  "sample_residuals": [
+    0.1533,
+    0.4235,
+    -0.7561,
+    -0.2854,
+    0.6609,
+    -0.4212,
+    -0.1761,
+    -0.1028,
+    -0.1577,
+    -0.2535,
+    0.2333,
+    0.3556,
+    0.161,
+    -0.2714,
+    -0.1695,
+    0.3088,
+    0.1683,
+    0.2984,
+    -0.228,
+    0.0666,
+    0.1082,
+    0.3809,
+    0.0312,
+    -0.3386,
+    -0.3382,
+    -0.1696,
+    0.161,
+    0.3541,
+    0.1982,
+    0.5521
+  ]
+}

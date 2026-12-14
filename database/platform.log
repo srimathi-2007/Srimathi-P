@@ -1,0 +1,161 @@
+2026-12-14 06:40:36 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 06:40:36 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:36 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:38 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:38 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:38 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:45 | INFO | strataml | Logged MLflow run 4779491a6fff4bda8e01a85824ab14ef in experiment Iris Species Classification
+2026-12-14 06:40:45 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:45 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:45 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:50 | INFO | strataml | Logged MLflow run a2d7baf3ef234524acd29e99dd6c8a50 in experiment Iris Species Classification
+2026-12-14 06:40:51 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:51 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:51 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:56 | INFO | strataml | Logged MLflow run 773f056502d14b2ea02690658bb4a3eb in experiment Iris Species Classification
+2026-12-14 06:40:56 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:56 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:56 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:56 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:40:56 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:02 | INFO | strataml | Logged MLflow run 444eaff9f57d46f6bf84858b7fdf88eb in experiment California Housing Regression
+2026-12-14 06:41:02 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:02 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:02 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:08 | INFO | strataml | Logged MLflow run 412ed567310d4477b4afc7f0a3b382f6 in experiment California Housing Regression
+2026-12-14 06:41:08 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:08 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:08 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:08 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:08 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:13 | INFO | strataml | Logged MLflow run 1e75552ef9dc4fd0adbedce3b290e15c in experiment Customer Segmentation Clustering
+2026-12-14 06:41:13 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:13 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:13 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:18 | INFO | strataml | Logged MLflow run 375eeb25808344a4b3dd3a4b8fedf2fc in experiment Customer Segmentation Clustering
+2026-12-14 06:41:18 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:18 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 06:41:19 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 06:41:19 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 06:41:19 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:24 | INFO | strataml | Logged MLflow run 187620c89510464cbf0f0f37b49f9af5 in experiment Pytest Iris Verification
+2026-12-14 06:41:24 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:24 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:24 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:29 | INFO | strataml | Logged MLflow run 3a7d877c603040c8a94ffe90b44f590a in experiment California Housing Regression
+2026-12-14 06:41:29 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:29 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:29 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:35 | INFO | strataml | Logged MLflow run 0f9419c10b4a4959ac38b6d713532396 in experiment Customer Segmentation Clustering
+2026-12-14 06:41:35 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 06:41:35 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 06:41:35 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:35 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 06:41:35 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 07:18:56 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 07:18:56 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:18:56 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:18:59 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:18:59 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:18:59 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:07 | INFO | strataml | Logged MLflow run fe9ca7cecad64ff39fbcdad09c2625d1 in experiment Iris Species Classification
+2026-12-14 07:19:07 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:07 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:07 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:13 | INFO | strataml | Logged MLflow run 85449ed382574ceb9164d2b3a9b86e45 in experiment Iris Species Classification
+2026-12-14 07:19:13 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:13 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:13 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:19 | INFO | strataml | Logged MLflow run ec62c79f82834932b186dd43403e5dcb in experiment Iris Species Classification
+2026-12-14 07:19:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:19 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:26 | INFO | strataml | Logged MLflow run 3f39d6470e6d49df8153a958ef205825 in experiment California Housing Regression
+2026-12-14 07:19:26 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:26 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:26 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:32 | INFO | strataml | Logged MLflow run 3529596507f741faa04ce5e523b103e1 in experiment California Housing Regression
+2026-12-14 07:19:32 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:32 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:32 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:32 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:32 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:37 | INFO | strataml | Logged MLflow run c532f873b2a24557907628494c23673f in experiment Customer Segmentation Clustering
+2026-12-14 07:19:37 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:37 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:37 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:47 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 07:19:47 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:47 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:50 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:50 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:50 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:57 | INFO | strataml | Logged MLflow run 03d64b61993e4546b26d429db487009a in experiment Iris Species Classification
+2026-12-14 07:19:57 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:57 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:19:57 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:03 | INFO | strataml | Logged MLflow run 16c2cc6a9dcc47ce930f41b8eb297212 in experiment Iris Species Classification
+2026-12-14 07:20:03 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:03 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:03 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:09 | INFO | strataml | Logged MLflow run ea370a1e02de4d79a648349a0e331e5a in experiment Iris Species Classification
+2026-12-14 07:20:09 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:09 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:09 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:09 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:09 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:14 | INFO | strataml | Logged MLflow run 8dad99c65ec64a48900b4968ec611f3b in experiment California Housing Regression
+2026-12-14 07:20:14 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:14 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:14 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:20 | INFO | strataml | Logged MLflow run 0bae8f0ea25b499cb1a7f47e8cb1784f in experiment California Housing Regression
+2026-12-14 07:20:20 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:20 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:20 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:20 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:20 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:26 | INFO | strataml | Logged MLflow run 7b21866aca3f4972a4ba533908e94d7f in experiment Customer Segmentation Clustering
+2026-12-14 07:20:26 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:26 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:26 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | INFO | strataml | Logged MLflow run 461e2c035f7e46a0bc684c969e9c9733 in experiment Customer Segmentation Clustering
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 07:20:31 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 07:20:31 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 07:20:31 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:31 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:37 | INFO | strataml | Logged MLflow run d332223c48cd43e898431007027778b3 in experiment Pytest Iris Verification
+2026-12-14 07:20:37 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:37 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:37 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:42 | INFO | strataml | Logged MLflow run 42562b9a6ba64456a55af20c3113d69e in experiment California Housing Regression
+2026-12-14 07:20:42 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:42 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:42 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:47 | INFO | strataml | Logged MLflow run 4f44f82fd8bc4a0893eececa6e7ce22d in experiment Customer Segmentation Clustering
+2026-12-14 07:20:47 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 07:20:47 | INFO | strataml | Initializing StrataML database schema...
+2026-12-14 07:20:47 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:47 | WARNING | strataml | MLflow HTTP server not reachable at http://127.0.0.1:5000; falling back to local SQLite MLflow backend store.
+2026-12-14 07:20:47 | INFO | strataml | Shutting down StrataML backend.
+2026-12-14 07:21:10 | INFO | strataml | Initializing StrataML database schema...

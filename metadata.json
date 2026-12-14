@@ -1,0 +1,6 @@
+{
+  "name": "StrataML — MLflow Experiment Tracking Platform",
+  "description": "Centralized MLOps platform for tracking, comparing, analyzing, and registering machine learning experiments with MLflow, FastAPI, and Scikit-learn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

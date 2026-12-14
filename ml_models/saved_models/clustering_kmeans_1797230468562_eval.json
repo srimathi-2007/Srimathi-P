@@ -1,0 +1,34 @@
+{
+  "algorithm": "KMeans",
+  "dataset": "customer_segments_synthetic.csv",
+  "metrics": {
+    "silhouette_score": 0.7843,
+    "inertia": 156.8803,
+    "calinski_harabasz_score": 4268.0395
+  },
+  "cluster_sizes": {
+    "cluster_0": 200,
+    "cluster_1": 200,
+    "cluster_2": 200
+  },
+  "centroids": [
+    [
+      -0.0364,
+      1.0157,
+      1.3903,
+      -1.2796
+    ],
+    [
+      1.1906,
+      0.3185,
+      -0.7636,
+      0.9453
+    ],
+    [
+      -1.1542,
+      -1.3342,
+      -0.6267,
+      0.3343
+    ]
+  ]
+}
